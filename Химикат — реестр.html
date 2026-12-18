@@ -1,0 +1,494 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>Химикат • Реестр проекта</title><style>
+body{max-width:1150px;margin:3% auto;padding:0 3%;font:16px/1.5 Segoe UI,sans-serif;color:#142d37}h1{font-size:38px;letter-spacing:-1px;margin:0}a,b,summary{color:#066657}button,select,input,textarea{font:inherit;border:1px solid #b4cbc8;background:white;padding:7px;border-radius:5px;max-width:100%;box-sizing:border-box}button,summary{cursor:pointer}button:first-child{background:#086658;color:white}header{position:sticky;top:0;background:#f4faf8;padding:12px;z-index:2}#sum{font-size:19px;font-weight:bold}article{padding:15px 0;border-bottom:1px solid #adc7c2}section{display:grid;grid-template-columns:3fr 1.3fr .6fr 1fr 1fr;gap:8px;align-items:end}label{font-size:13px;color:#425b62}label>*{display:block;width:100%;font-size:16px;color:#142d37}textarea{min-height:80px}details{padding:8px 0}summary{font-weight:bold}small{color:#55696c}#msg{color:#8e4214} @media(max-width:750px){section{grid-template-columns:1fr 1fr}header{position:static}}@media print{header{position:static}button{display:none}article{break-inside:avoid}}
+</style>
+<small>ХИМИКАТ / FDM • 19.12.2026 • рабочая версия</small><h1>Комплектующие и решения</h1>
+<p>Цены в рублях из сметы 16–19 декабря. Проверьте стоимость и наличие перед заказом. В план входят этапы 1 и 2. Позиции без цены показаны отдельно. Аналоги не суммируются. Изменение этапа меняет состав плана.</p>
+<details open><summary>Принятые функции и проверка готовности</summary><ol>
+<li>Самодиагностика. При запуске показывать состояние датчиков и наличие бака. Имитировать обрыв и отсутствие бака. Не показывать готовность при неопределённом состоянии.</li>
+<li>История. Сохранять номер цикла, длительность, начальную и конечную массу и причину остановки. Прерванный цикл должен остаться в журнале после перезагрузки. Разность масс не равна расходу без учёта возврата.</li>
+<li>Обслуживание. Калибровка весов и тест экрана, подсветки, звука, датчиков без обхода защит. Сравнить показания до и после повторной установки бака.</li>
+<li>Паспорт. Версия платы и прошивки, счётчик запусков, наработка, статистика ошибок. Сверить с журналом после рестарта.</li>
+<li>Съёмная панель. Проверить доступ к разъёмам без вскрытия камеры и правильность повторного подключения.</li></ol>
+<p>Сначала проверить выводы и адреса I²C по <a href="https://docs.waveshare.com/ESP32-Touch-LCD-3.5">документации Waveshare</a>. Плату разводить после стенда. До оценки специалистом и проверки независимых защит предусмотрены только сухие и водяные испытания. <a href="https://ionscience.com/en/gas-fact-sheets/detecting-dichloromethane/">Данные по ДХМ</a>.</p></details>
+<p>В строках можно менять состав, этап, количество, цены и пояснения. «Сохранить HTML» записывает всю таблицу вместе с правками. Если браузер скачал копию, её нужно сохранить в папке проекта под исходным именем для следующего коммита. GitHub не синхронизируется автоматически.</p>
+<header><div id="sum"></div><button id="save">Сохранить HTML</button> <button id="add">+ Позиция</button> <input id="query" placeholder="Поиск"> <select id="filter"><option value="">Все этапы</option></select> Лимит <input id="lim" type="number" min="0" style="width:105px"><div id="msg"></div></header>
+<main></main><script id="data" type="application/json">{
+ "limit": 30000,
+ "items": [
+  {
+   "name": "Waveshare ESP32-Touch-LCD-3.5-EN · 32871",
+   "qty": 1,
+   "price": 3570,
+   "stage": 1,
+   "url": "https://amperkot.ru/products/plata_razrabotki_waveshare_esp32touchlcd35en_s_35sensornyim_zhkdispleem_320_x_480_vstroennyiy_audiokodek_ii__s_rtc_batareey/42750844.html",
+   "why": "Экран и контроллер в одном корпусе. Для меню и журнала второй ESP32 пока не нужен. Сверить ревизию, разъёмы и свободные выводы до изготовления платы.",
+   "note": ""
+  },
+  {
+   "name": "Адаптер USB-C 5 В 3 А",
+   "qty": 1,
+   "price": 690,
+   "stage": 1,
+   "url": "https://amperkot.ru/products/power/adapters/?page=2",
+   "why": "Питание логики на столе. Исключить из покупки при наличии подходящего адаптера. Проверить кабель передачи данных.",
+   "note": ""
+  },
+  {
+   "name": "MCP23017 · 40325910",
+   "qty": 1,
+   "price": 310,
+   "stage": 2,
+   "url": "https://amperkot.ru/products/modul_rasshireniya_portov_mcp23017_i2c_16_gpio/40325910.html",
+   "why": "Дополнительные дискретные входы при нехватке GPIO. До заказа составить карту контактов и адресов I²C. Не использовать как независимую защиту.",
+   "note": ""
+  },
+  {
+   "name": "MB102 · 830 точек",
+   "qty": 1,
+   "price": 120,
+   "stage": 1,
+   "url": "https://amperkot.ru/products/bespaechnaya_maketnaya_plata__solderless_breadboard_mb102_na_830_tochek/23864773.html",
+   "why": "Проверка логики до фрезеровки. Только малые токи, без силовой нагрузки.",
+   "note": ""
+  },
+  {
+   "name": "Dupont 20 см · ММ, ПМ, ПП по 40",
+   "qty": 3,
+   "price": 90,
+   "stage": 1,
+   "url": "https://amperkot.ru/products/wires/jumpers/",
+   "why": "Три комплекта для разных типов штырей и гнёзд. Для финальной сборки заменить фиксируемыми разъёмами.",
+   "note": ""
+  },
+  {
+   "name": "MC-38 · вместо пары Littelfuse, сухой макет",
+   "qty": 1,
+   "price": 60,
+   "stage": 0,
+   "url": "https://amperkot.ru/products/provodnoy_datchik_otkryitiya_dveri_okna_mc38/39333526.html",
+   "why": "Недорогая индикация положения двери снаружи. Возможен ранний сигнал до прижима, поэтому отдельно контролировать защёлки.",
+   "note": ""
+  },
+  {
+   "name": "Littelfuse 59135-1-S-02-A",
+   "qty": 1,
+   "price": 891,
+   "stage": 0,
+   "url": "https://konnect-market.ru/magazin/4005-polojenie-blizost-skorost-moduli-littelfuse/km-littelfuse-016749-59135-1-s-02-a-littelfuse-modul",
+   "why": "Альтернатива MC-38 с конкретным парным магнитом. Нужен только при выборе этой пары, герметичность не измеряет.",
+   "note": ""
+  },
+  {
+   "name": "Littelfuse 57135-000 · от",
+   "qty": 1,
+   "price": 300,
+   "stage": 0,
+   "url": "https://eicom.ru/product/57135-000/",
+   "why": "Ответный магнит для 59135. Продаётся отдельно, цену проверить для одной штуки.",
+   "note": ""
+  },
+  {
+   "name": "KW12-3 · защёлки и бак",
+   "qty": 3,
+   "price": 23,
+   "stage": 1,
+   "url": "https://radiobuy.ru/knopki_koncevye/mikropereklyuchatel_koncevoy_kw12_3_ro2251/",
+   "why": "Два контакта положения защёлок и один наличия бака. При тесте открыть каждую защёлку отдельно и имитировать обрыв провода.",
+   "note": ""
+  },
+  {
+   "name": "XKC-Y25-V · один порог, только водяной макет",
+   "qty": 1,
+   "price": 426,
+   "stage": 0,
+   "url": "https://www.ozon.ru/product/beskontaktnyy-datchik-urovnya-zhidkosti-xkc-y25-v-6000862108/",
+   "why": "Один порог через неметаллическую стенку на воде. Для металлического бака и непрерывной шкалы не подходит.",
+   "note": ""
+  },
+  {
+   "name": "Тензобалка 10 кг · 005494 под заказ",
+   "qty": 1,
+   "price": 135,
+   "stage": 1,
+   "url": "https://www.chipster.ru/catalog/arduino-and-modules/sensor-modules/weight-sensors/",
+   "why": "Измеряет массу платформы с баком. Проверить запас нагрузки и повторяемость после извлечения. Корпус опереть отдельно.",
+   "note": ""
+  },
+  {
+   "name": "HX711 · 39163795",
+   "qty": 1,
+   "price": 60,
+   "stage": 1,
+   "url": "https://amperkot.ru/products/24_razryadnyiy_atsp_na_osnove_mikroshemyi_hx711/39163795.html",
+   "why": "Усилитель и АЦП для слабого сигнала тензобалки. Проверить ноль и несколько контрольных масс, затем вывести шкалу в мл.",
+   "note": ""
+  },
+  {
+   "name": "DS18B20 TO-92 · снаружи",
+   "qty": 2,
+   "price": 120,
+   "stage": 2,
+   "url": "https://amperkot.ru/products/datchik_temperaturyi_ds18b20__to92/23934610.html",
+   "why": "Две внешние точки температуры для оценки теплового режима. Датчик поверхности не измеряет температуру жидкости напрямую.",
+   "note": ""
+  },
+  {
+   "name": "TDM BS542 · SQ0704-0052",
+   "qty": 1,
+   "price": 261.09,
+   "stage": 2,
+   "url": "https://www.elcn.ru/catalog/product/23860/",
+   "why": "Фиксируемая кнопка для отработки останова. Не заменяет независимую цепь защиты. После возврата питания автозапуск запрещён.",
+   "note": ""
+  },
+  {
+   "name": "KY-012 · опция, 5 В",
+   "qty": 1,
+   "price": 44,
+   "stage": 0,
+   "url": "https://procontact74.ru/14-arduino-elektronnye-moduli/zvukovyie-moduli/58426-modylaktivnogozymmeraky012/",
+   "why": "Резерв звуковой индикации, если аудиовыход экрана неудобен. Требуется проверка драйвера.",
+   "note": ""
+  },
+  {
+   "name": "TEC1-12706 · mp39, только элемент, стенд",
+   "qty": 1,
+   "price": 441,
+   "stage": 2,
+   "url": "https://arduino54.ru/catalog/raznoe/element-pelte-tec1-12706/",
+   "why": "Только для проверки охлаждения на водяном стенде. Сначала оценить тепловую нагрузку и радиатор. Эффективность возврата растворителя неизвестна.",
+   "note": ""
+  },
+  {
+   "name": "Комплект охлаждения 1010366 · нет в наличии, ориентир",
+   "qty": 1,
+   "price": 550,
+   "stage": 0,
+   "url": "https://roboshop.spb.ru/radio/radiatory/diy-radiator-set-peltier",
+   "why": "Ориентир для сравнения радиаторов. В карточке не было наличия. Проверить теплоотвод и не дублировать комплектный вентилятор.",
+   "note": ""
+  },
+  {
+   "name": "GDSTIME GDA6020 · обдув снаружи",
+   "qty": 1,
+   "price": 235,
+   "stage": 2,
+   "url": "https://amperkot.ru/products/ventilyator_gdstime_gda6020_dlya_korpusa_12v_60x60x20_mm/41225160.html",
+   "why": "Обдув внешнего радиатора чистым воздухом. Проверить пусковой ток и расход через рёбра. Для паров не выбран.",
+   "note": ""
+  },
+  {
+   "name": "MOS D4184 · стенд",
+   "qty": 1,
+   "price": 45,
+   "stage": 0,
+   "url": "https://amperkot.ru/products/modul_mosfet_mos_d4184/39166194.html",
+   "why": "Стендовый ключ постоянного тока. Проверить управление от 3,3 В и нагрев под нагрузкой до выбора.",
+   "note": ""
+  },
+  {
+   "name": "LM2596S с дисплеем · опция",
+   "qty": 1,
+   "price": 150,
+   "stage": 0,
+   "url": "https://amperkot.ru/products/dcdc_preobrazovatel_ponizhayuschiy_s_displeem_lm2596s/24362827.html",
+   "why": "Вариант питания логики от общего источника. Проверить пульсации, ток и защиту от обратного питания USB.",
+   "note": ""
+  },
+  {
+   "name": "Реле 3,3 В · 39166162 · стенд",
+   "qty": 1,
+   "price": 185,
+   "stage": 0,
+   "url": "https://amperkot.ru/products/modul_rele_1kanalnyiy_optoizolirovannyiy_33v/39166162.html",
+   "why": "Для проверки коммутации на стенде. Не является реле безопасности. Выбор зависит от тока и характера нагрузки.",
+   "note": ""
+  },
+  {
+   "name": "Mean Well GST120A12-R7B",
+   "qty": 1,
+   "price": 3676,
+   "stage": 2,
+   "url": "https://www.mean-well.ru/store/GST120A12-R7B/",
+   "why": "Ориентир 12 В, 8,5 А. Предварительный расчёт только для Пельтье и вентилятора. Проверить остальные нагрузки до заказа.",
+   "note": ""
+  },
+  {
+   "name": "Mean Well GST25A24-P1J",
+   "qty": 1,
+   "price": 1606,
+   "stage": 0,
+   "url": "https://www.mean-well.ru/store/GST25A24-P1J/",
+   "why": "Вариант для замка на 24 В. Не нужен при выборе только 12-вольтовых устройств.",
+   "note": ""
+  },
+  {
+   "name": "Прижим 4001 ZK01 · проба на рамке",
+   "qty": 2,
+   "price": 178,
+   "stage": 2,
+   "url": "https://cnctech.ru/zaschelka-4001-zk01",
+   "why": "Два раздельных прижима на пробной рамке. Проверить равномерность прижима, перекос и усилие закрытия.",
+   "note": ""
+  },
+  {
+   "name": "Язычок 4 · 24339251 · 12 В, только сухой макет",
+   "qty": 1,
+   "price": 490,
+   "stage": 2,
+   "url": "https://amperkot.ru/products/elektronnyiy_dvernoy_zamok_12v__yazyichok_4/24339251.html",
+   "why": "Основной кандидат для демонстрации запирания. Уточнить ток, время включения и контроль язычка. Для защиты при ДХМ не подтверждён.",
+   "note": ""
+  },
+  {
+   "name": "Omron D4NL-1AFA-B · 24 В",
+   "qty": 1,
+   "price": 17201,
+   "stage": 0,
+   "url": "https://tek-el.ru/item/609755",
+   "why": "Промышленная блокировка с механическим удержанием. Нужны ключ, питание 24 В, проверка геометрии и независимая цепь.",
+   "note": ""
+  },
+  {
+   "name": "D4DS-K1 · прямой ключ",
+   "qty": 1,
+   "price": 1715,
+   "stage": 0,
+   "url": "https://tmelectronics.ru/product/D4DS-K1/",
+   "why": "Ответная часть Omron. Проверить радиус траектории двери и соосность до покупки.",
+   "note": ""
+  },
+  {
+   "name": "AL-ZM-01 · вариант 24 В, только сухой макет",
+   "qty": 1,
+   "price": 2410,
+   "stage": 0,
+   "url": "https://www.alekolock.ru/products/electromechanical-locks/general/al-zm-01/",
+   "why": "Запасной замок камеры хранения. Для демонстрации, проверить исполнение по напряжению. Альтернатива язычку.",
+   "note": ""
+  },
+  {
+   "name": "Schmersal AZM 161SK-12/12RK-024",
+   "qty": 1,
+   "price": 35070,
+   "stage": 0,
+   "url": "https://schmersal.su/safe-switching-and-monitoring/solenoid-interlocks/azm-161sk-1212rk-024.html",
+   "why": "Промышленная альтернатива Omron. С ключом превышает текущий ориентир бюджета. Требуется отдельная проверка защитной системы.",
+   "note": ""
+  },
+  {
+   "name": "AZM 161-B1 · проверить траекторию двери",
+   "qty": 1,
+   "price": 1703,
+   "stage": 0,
+   "url": "https://schmersal.su/safe-switching-and-monitoring/solenoid-interlocks/actuator-azm-161-b1.html",
+   "why": "Ответная часть Schmersal. Выбирать только под подходящее направление ввода и радиус.",
+   "note": ""
+  },
+  {
+   "name": "KAPP 31014150 · только для примерки с водой, 265 × 162 × 150 мм",
+   "qty": 1,
+   "price": 1983,
+   "stage": 0,
+   "url": "https://entero.ru/item/44135",
+   "why": "Готовая тара для примерки на воде. Высота 150 мм против цели компактного основания. Совместимость с ДХМ не установлена.",
+   "note": ""
+  },
+  {
+   "name": "ДХМ в воздухе рабочей зоны · один показатель, без оценки выезда",
+   "qty": 1,
+   "price": 800,
+   "stage": 0,
+   "url": "https://gklab.ru/analiz-vozduha/analiz-vozduha-rabochej-zony/",
+   "why": "Цена за один показатель по прайсу. Выезд, отбор и число проб уточнить. Анализ не заменяет непрерывный контроль.",
+   "note": ""
+  },
+  {
+   "name": "Плата FR-4, фрезеровка и сверление",
+   "why": "Односторонняя плата интерфейсов со съёмными модулями. Проверить минимальный зазор на тестовом фрагменте и точность сверления. При изоляционной фрезеровке травление не требуется.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Монтаж и защита питания",
+   "why": "Разъёмы, жгуты, клеммы, предохранители и разгрузка кабеля. Выбрать после замера пусковых токов.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Съёмный электронный модуль",
+   "why": "Отдельная сухая панель с маркировкой жгутов. Извлечение при отключённом питании без разборки камеры.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Наружный корпус и рама",
+   "why": "Взвесить пластик по слайсеру, учесть крепёж и опору весов. Филамент не считать барьером для ДХМ.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Камера, стекло и прокладки",
+   "why": "Запросить цену по чертежу с указанием марки материалов, швов, сменных уплотнений и подтверждения совместимости с жидкостью и парами.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Петли, ручка и рамка",
+   "why": "Боковое открывание. Проверить траекторию, жёсткость и выемку кассеты.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Стол PTFE, опора, слив",
+   "why": "Съёмная кассета. Уклон задаёт опора. Проверить прогиб и застой воды, запросить стоимость раскроя.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Один бак с крышкой и направляющими",
+   "why": "Общая ёмкость подачи и возврата. Объём уточнить измерениями. При повторном возврате жидкость не считать дважды.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Поддон и контроль протечки",
+   "why": "Независимый сигнал жидкости вне бака. Проверить материал и метод обнаружения. Обычный водяной датчик не считать пригодным для ДХМ.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Независимый верхний уровень",
+   "why": "Контроль при отказе весов. Проверить имитацию переполнения на воде и сигнал отсутствия бака.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Подсветка через стекло",
+   "why": "Светодиоды снаружи. Проверить блики на стекле, нагрев и видимость деталей.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Динамик и кабель",
+   "why": "Проверить комплект Waveshare и громкость. Дублировать важные сообщения на экране.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Генератор и драйвер",
+   "why": "Доступен образец знакомого. Нужны модель и паспорт всей контактной части. Испытания с водой не подтверждают стойкость к ДХМ.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Теплоотвод и термозащита",
+   "why": "Радиатор, крепёж, контактные поверхности, независимый контроль перегрева. Не дублировать выбранный набор.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Контроль ДХМ",
+   "why": "Уточнить у лаборатории метод, диапазон и калибровку. Обычный PID 10,6 эВ для прямого измерения не годится.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Вытяжка и контроль тяги",
+   "why": "Шкаф доступен. Проверить со специалистом удержание при обслуживании и поведение при отказе тяги.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Контроль утечек камеры",
+   "why": "Согласовать проверку пустой камеры и критерии приёмки. Геркон не измеряет утечки.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Независимая защитная цепь",
+   "why": "Согласовать блокировку, контроль запирания, останов и отказ питания. ESP32 отвечает за интерфейс, не за единственную защиту.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  },
+  {
+   "name": "Доставка и изготовление",
+   "why": "Внести по счетам, исключить повторный учёт услуг и материалов.",
+   "stage": 3,
+   "price": null,
+   "qty": 1,
+   "url": "",
+   "note": ""
+  }
+ ]
+}</script>
+<script>
+const $=s=>document.querySelector(s),db=JSON.parse($('#data').textContent),st=['Альтернатива','1 · Сейчас','2 · Позже','Уточнить','Есть','Исключено'],money=n=>n.toLocaleString('ru-RU',{maximumFractionDigits:2})+' ₽';
+let dirty=false;function edit(){dirty=true;$('#msg').textContent='Есть несохранённые изменения';total()}
+st.forEach((s,i)=>$('#filter').add(new Option(s,i)));$('#lim').value=db.limit;$('#lim').oninput=e=>{db.limit=Math.max(0,+e.target.value);edit()};
+function totals(d){let a=0,b=0,u=0;for(let x of d.items){if([1,2,3].includes(x.stage)&&x.price==null)u++;if(x.stage===1)a+=x.qty*x.price;if(x.stage===2)b+=x.qty*x.price}return [a,b,u]}
+function total(){let [a,b,u]=totals(db);$('#sum').textContent='Сейчас '+money(a)+' · позже '+money(b)+' · план '+money(a+b)+' · без цены '+u+' · '+(db.limit>=a+b?'остаток ':'превышение ')+money(Math.abs(db.limit-a-b))}
+function draw(){let m=$('main');m.innerHTML='';db.items.forEach((x,i)=>{if(($('#filter').value!==''&&+$('#filter').value!==x.stage)||![x.name,x.note,x.why].join(' ').toLowerCase().includes($('#query').value.toLowerCase()))return;
+let el=document.createElement('article');m.append(el);el.innerHTML='<section><label>№ '+(i+1)+' · Компонент<input></label><label>Этап<select></select></label><label>Шт.<input type="number" min="1"></label><label>₽ / ед.<input type="number" min="0" step=".01"></label><b></b></section><p></p><a target="_blank" rel="noopener noreferrer">Источник ↗</a><details><summary>Изменить обоснование, ссылку и заметку</summary><label>Обоснование<textarea></textarea></label><label>Ссылка<input></label><label>Моя заметка<textarea></textarea></label></details><small></small>';
+let sel=el.querySelector('select');st.forEach((s,j)=>sel.add(new Option(s,j)));
+function refresh(){el.querySelector('b').textContent=x.price===null?'Нет цены':money(x.qty*x.price);el.querySelector('p').textContent=x.why;el.querySelector('small').textContent=x.note;let a=el.querySelector('a');a.hidden=!/^https?:\/\//i.test(x.url);a.href=a.hidden?'#':x.url}
+el.querySelectorAll('input,select,textarea').forEach((f,j)=>{let k=['name','stage','qty','price','why','url','note'][j];f.value=x[k]??'';f.oninput=()=>{x[k]=j===1?+f.value:j===2?Math.max(1,Math.floor(+f.value)):j===3?(f.value===''?null:Math.max(0,+f.value)):f.value;refresh();edit()};if(j===2||j===3)f.onchange=()=>f.value=x[k]??''});refresh()});total()}
+$('#query').oninput=$('#filter').onchange=draw;$('#add').onclick=()=>{db.items.push({name:'Новая позиция',qty:1,price:null,stage:3,why:'',url:'',note:''});$('#query').value=$('#filter').value='';draw();edit();$('main').lastChild.querySelector('input').focus()};
+function serialize(){let doc=document.documentElement.cloneNode(true);doc.querySelector('main').innerHTML='';doc.querySelector('#filter').length=1;doc.querySelector('#msg').textContent='';doc.querySelector('#data').textContent=JSON.stringify(db,null,1).replaceAll('<','\\u003c');return '<!doctype html>'+doc.outerHTML}
+$('#save').onclick=async()=>{let file='Химикат — реестр.html',blob=new Blob([serialize()],{type:'text/html;charset=utf-8'});try{if(!window.showSaveFilePicker)throw Error();let h=await showSaveFilePicker({suggestedName:file}),w=await h.createWritable();await w.write(blob);await w.close();$('#msg').textContent='Сохранено';dirty=false}catch(e){if(e.name==='AbortError')return;let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=file;a.click();$('#msg').textContent='Проверьте сохранение копии в загрузках';dirty=false}};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=true}};draw()
+</script></html>
