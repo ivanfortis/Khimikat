@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780">
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path fill="#007c82" d="M0 0L6 3 0 6Z"/></marker><linearGradient id="light" x2="0" y2="1"><stop stop-color="#ffe38b"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect width="1200" height="780" fill="#f5f8fa"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#152e45" font-size="21">
+<text x="44" y="46" font-size="15" font-weight="bold" letter-spacing="3">ХИМИКАТ    /    ЭСКИЗ 01     •     ВИД СБОКУ</text>
+<text x="44" y="94" font-size="36" font-weight="bold">Вентилятор охлаждает радиатор снаружи</text>
+<text x="44" y="130">Через сплошную стенку передаётся тепло. Воздух через неё не проходит.</text>
+<rect x="144" y="246" width="475" height="340" fill="#fff" stroke="#203a52" stroke-width="16"/>
+<path d="M154 294L465 343 465 504 154 324Z" fill="url(#light)"/>
+<rect x="132" y="265" width="24" height="301" fill="#c7e7f2" stroke="#255979" stroke-width="3"/>
+<path stroke="#b53a67" stroke-width="13" d="M144 253v18M144 561v18"/>
+<path d="M66 294H120V326" stroke="#24384b" stroke-width="7" fill="none"/>
+<path d="M100 306l14 14" stroke="#f3a510" stroke-width="12"/>
+<path d="M108 310l25 -9" stroke="#ffba17" stroke-width="3"/>
+<text x="46" y="202" font-weight="bold">LED под козырьком</text><path d="M98 214v72" stroke="#789" fill="none"/>
+<text x="44" y="466" transform="rotate(-90 44 466)">Стекло</text><path d="M60 431h70" stroke="#789"/>
+<text x="377" y="356" text-anchor="middle" font-weight="bold" font-size="26">Рабочая камера</text>
+<text x="377" y="393" text-anchor="middle">Внутреннего вентилятора</text><text x="377" y="422" text-anchor="middle">в этом варианте нет</text>
+<path d="M193 532H550" stroke="#84969f" stroke-width="14"/>
+<path fill="#d0dce3" d="M303 525V465H367V492H426V525Z"/>
+<text x="420" y="202" font-weight="bold">Сплошная стенка</text><path d="M554 213l65 25" stroke="#789"/>
+<rect x="627" y="302" width="26" height="206" fill="#438bad"/>
+<rect x="653" y="302" width="33" height="206" fill="#e1a05f"/>
+<rect x="686" y="283" width="17" height="245" fill="#a75630"/>
+<rect x="703" y="285" width="130" height="10" fill="#cc7951"/><rect x="703" y="318" width="130" height="10" fill="#cc7951"/><rect x="703" y="351" width="130" height="10" fill="#cc7951"/><rect x="703" y="384" width="130" height="10" fill="#cc7951"/><rect x="703" y="417" width="130" height="10" fill="#cc7951"/><rect x="703" y="450" width="130" height="10" fill="#cc7951"/><rect x="703" y="483" width="130" height="10" fill="#cc7951"/><rect x="703" y="516" width="130" height="10" fill="#cc7951"/>
+<text x="742" y="204" fill="#974723" font-weight="bold">Радиатор</text><path d="M793 217V282" stroke="#a75630"/>
+<rect x="885" y="317" width="61" height="190" rx="8" fill="#203a52"/>
+<path d="M914 338V486" stroke="#91bfc2" stroke-width="16" stroke-dasharray="53 41"/>
+<text x="925" y="247" font-weight="bold">Вентилятор</text><path d="M951 258L915 317" stroke="#789"/>
+<g fill="none" stroke="#007c82" stroke-width="5" marker-end="url(#arrow)">
+<path d="M1138 395H954"/><path d="M878 370H739"/><path d="M878 468H739"/><path d="M867 490V560H1090"/></g>
+<g fill="#007c82"><text x="968" y="347">Наружный</text><text x="968" y="375">воздух</text><text x="886" y="595">Тёплый воздух</text></g>
+<path d="M640 511V598L548 622" stroke="#438bad" fill="none"/><text x="374" y="645" fill="#245b80">Модуль Пельтье</text>
+<path d="M143 581L94 618" stroke="#b53a67"/><text x="44" y="645" fill="#a62f58">Уплотнение двери</text>
+<path d="M44 673H1156" stroke="#bacad6"/>
+<text x="44" y="709" font-weight="bold">При остановке обдува появляется риск перегрева. Отверстия в стенке нет.</text>
+<text x="44" y="747" font-size="18">Эскиз теплопередачи. Слив, вводы и удаление паров не показаны. Герметичность сборки требует проверки.</text></g></svg>
