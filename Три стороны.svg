@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="784" viewBox="0 0 1240 784" role="img" aria-labelledby="title description">
+<title id="title">Химикат. Варианты охлаждения, вид сверху</title>
+<desc id="description">Слева один задний модуль, в центре он же с П-образной наружной пластиной, справа три независимых модуля. Дверь спереди. Схема не показывает отвод паров.</desc>
+<defs>
+ <g id="chamber">
+  <rect x="-111" y="-111" width="222" height="222" fill="white" stroke="#1b3646" stroke-width="7"/>
+  <rect x="-96" y="-96" width="192" height="192" fill="#f3f6f7" stroke="#b6c4ca" stroke-dasharray="5 6"/>
+  <path d="M-98 111H98" stroke="#a2cde4" stroke-width="9"/>
+  <circle cx="-108" cy="115" r="7" fill="#1b3646"/>
+  <path d="M103 115h13v9h-13" fill="#1b3646"/>
+  <text y="-4" font-size="21" font-weight="600">220 × 220 мм</text>
+  <text y="22" font-size="16">внутри камеры</text>
+  <text y="143" font-size="16">Дверца со стеклом</text>
+ </g>
+ <g id="cooler">
+  <path d="M-27 -118H27" stroke="#1161a0" stroke-width="8"/>
+  <path d="M-58 -126H58" stroke="#ac5024" stroke-width="7"/>
+  <path d="M-55 -126v-19M-44 -126v-19M-33 -126v-19M-22 -126v-19M-11 -126v-19M0 -126v-19M11 -126v-19M22 -126v-19M33 -126v-19M44 -126v-19M55 -126v-19" stroke="#d87a41" stroke-width="4"/>
+  <rect x="-44" y="-164" width="88" height="12" rx="3" fill="#425b67"/>
+  <path d="M-35 -158h29m12 0h29" stroke="#d2e0e6" stroke-width="3"/>
+ </g>
+</defs>
+<rect width="1240" height="784" fill="#fff"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#173448">
+ <text x="38" y="40" font-weight="700" font-size="15" letter-spacing="2" fill="#007668">ХИМИКАТ    /    КОМПОНОВКА    02     •     ВИД СВЕРХУ</text>
+ <text x="36" y="92" font-weight="700" font-size="39">Одна стенка или три?</text>
+ <g font-size="17">
+  <path d="M40 132h26" stroke="#1161a0" stroke-width="8"/><text x="78" y="138">Пельтье</text>
+  <path d="M205 132h26" stroke="#d87a41" stroke-width="8"/><text x="243" y="138">Радиатор</text>
+  <path d="M380 132h26" stroke="#425b67" stroke-width="8"/><text x="418" y="138">Вентилятор</text>
+  <path d="M573 132h26" stroke="#008679" stroke-width="8"/><text x="611" y="138">Наружная пластина</text>
+  <text x="1200" y="138" text-anchor="end" fill="#536975">Без масштаба</text>
+ </g>
+ <path d="M38 163H1202M420 188V640M820 188V640M38 662H1202" stroke="#cedade" stroke-width="1.5"/>
+ <g text-anchor="middle">
+  <g font-size="23" font-weight="700"><text x="220" y="208">А   /   Задний модуль</text><text x="620" y="208">Б   /   П-образная пластина</text><text x="1020" y="208">В   /   Три модуля</text></g>
+  <g transform="translate(220 401)"><use href="#chamber"/><use href="#cooler"/></g>
+  <g transform="translate(620 401)"><use href="#chamber"/><path d="M-118 87V-118H118V87" fill="none" stroke="#008679" stroke-width="7"/><use href="#cooler" y="-7"/></g>
+  <g transform="translate(1020 401)"><use href="#chamber"/><use href="#cooler"/><use href="#cooler" transform="rotate(90)"/><use href="#cooler" transform="rotate(-90)"/></g>
+  <g font-size="21" font-weight="600"><text x="220" y="591" fill="#007668">Первая проверка</text><text x="620" y="591">Сравнить с А</text><text x="1020" y="591" fill="#ab4822">Отложить</text></g>
+  <g font-size="17"><text x="220" y="624">1 Пельтье  ·  1 вентилятор</text><text x="620" y="624">1 Пельтье  ·  1 вентилятор</text><text x="1020" y="624">3 Пельтье  ·  3 вентилятора</text></g>
+ </g>
+ <text x="38" y="703" font-size="21" font-weight="600">Стенка остаётся сплошной. Вентиляторы обдувают только внешние радиаторы.</text>
+ <text x="38" y="744" font-size="18" fill="#435e6c">Испытания на воде. Отвод паров, слив, датчики и крепления здесь не показаны. Это отдельные узлы.</text>
+</g></svg>
